@@ -1,6 +1,6 @@
 # Snowball Game
 
-Snowball Game is a two-player console game developed for the CME1251 course. Two teams take turns throwing snowballs by entering an angle and velocity. The aim is to eliminate both snowmen of the opposing team.
+Snowball Game is a two-player C# console game developed as a team project for the CME1251 course. Two teams take turns throwing snowballs by entering an angle and velocity. The aim is to eliminate both snowmen of the opposing team.
 
 ## Features
 
@@ -12,6 +12,12 @@ Snowball Game is a two-player console game developed for the CME1251 course. Two
 - Angle and velocity based snowball movement
 - Friendly-fire collisions
 - One-turn rest after a thrower is hit
+
+## Team Members
+
+- Melih Küçük
+- Mustafa Koçaş
+- Muhammed Mustafa Ayyıldız
 
 ## Game Rules
 
